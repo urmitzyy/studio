@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "mall-hero",
+      "description": "Modern shopping mall interior",
+      "imageUrl": "https://picsum.photos/seed/robinsons1/1200/600",
+      "imageHint": "shopping mall"
+    },
+    {
+      "id": "voucher-fashion",
+      "description": "Fashion retail voucher",
+      "imageUrl": "https://picsum.photos/seed/fashion/400/200",
+      "imageHint": "fashion retail"
+    },
+    {
+      "id": "voucher-food",
+      "description": "Restaurant dining voucher",
+      "imageUrl": "https://picsum.photos/seed/food/400/200",
+      "imageHint": "restaurant dining"
+    }
+  ]
+}
