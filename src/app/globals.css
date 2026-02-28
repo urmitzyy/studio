@@ -1,29 +1,28 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 240 25% 94%; /* #ECECF3 */
-    --foreground: 240 57% 29%; /* Dark Indigo text */
+    --background: 0 0% 100%; /* White */
+    --foreground: 0 0% 10%; /* Near black */
     --card: 0 0% 100%;
-    --card-foreground: 240 57% 29%;
+    --card-foreground: 0 0% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 240 57% 29%;
-    --primary: 240 57% 29%; /* #1F1F73 - Dark Indigo */
+    --popover-foreground: 0 0% 10%;
+    --primary: 357 74% 46%; /* Robinsons Red */
     --primary-foreground: 0 0% 100%;
-    --secondary: 200 92% 57%; /* #2EB2F5 - Sky Blue */
-    --secondary-foreground: 0 0% 100%;
-    --muted: 240 10% 90%;
-    --muted-foreground: 240 10% 40%;
-    --accent: 200 92% 57%;
+    --secondary: 0 0% 96%; /* Light gray */
+    --secondary-foreground: 357 74% 46%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 40%;
+    --accent: 357 74% 46%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 20% 85%;
-    --input: 240 20% 90%;
-    --ring: 240 57% 29%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 357 74% 46%;
     --radius: 0.75rem;
   }
 }
@@ -43,5 +42,5 @@
 
 .voucher-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 25px -5px rgba(31, 31, 115, 0.1), 0 8px 10px -6px rgba(31, 31, 115, 0.1);
+  box-shadow: 0 10px 25px -5px rgba(204, 31, 38, 0.1), 0 8px 10px -6px rgba(204, 31, 38, 0.1);
 }
